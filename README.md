@@ -18,4 +18,4 @@ I build lightweight, high-craft web games inspired by Indian epics — optimized
 - **Automation & Tooling:** GitHub Actions, Node.js test runner, Playwright, automated PR workflows
 
 ## GitHub Stats
-[https://github-readme-stats.vercel.app/api?username=chandan22-cell&show_icons=true&theme=tokyonight&hide_border=true]
+<img src="https://github-readme-stats.vercel.app/api?username=chandan22-cell&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
