@@ -1,32 +1,21 @@
-# Hi, I'm Chandan Sharma 👋
+# Hi, I'm Chandan Sharma
 
-**Diploma in Computer Engineering** student at **Government Polytechnic, Daman** (living in **Vapi, India**) — building culturally respectful, browser-playable games inspired by the **Ramayan** and **Mahabharat** with **Google AI & Antigravity**.
+Diploma in **Computer Engineering** student at **Government Polytechnic, Daman** (living in Vapi, Gujarat, India).
+I build lightweight, high-craft web games inspired by Indian epics — optimized for low-VRAM hardware (`0.5 GB` iGPU) and backed by automated CI/CD workflows.
 
----
+## Featured Live Games
 
-## Featured Projects
+| Project | Stack | Highlights | Play |
+| --- | --- | --- | --- |
+| **[DharmaVerse (3D)](https://github.com/chandan22-cell/dharmaverse)** | Three.js · TypeScript · Vite | Low-VRAM 3D engine (`DPR <= 1.5`, procedural textures), 8-track automated learning loop, `10,000`-specialist composable router (`100 x 10 x 10`), PR-gated CI auto-implementation | [Live Demo](https://chandan22-cell.github.io/dharmaverse/) |
+| **[Yuga Chronicles (2D)](https://github.com/chandan22-cell/yuga-chronicles)** | HTML5 Canvas · JavaScript | Fast 2D action-RPG with crisp parry/guard windows, hitstop & screen-shake tuning, zero-allocation enemy telegraphs | [Live Demo](https://chandan22-cell.github.io/yuga-chronicles/) |
 
-### [DharmaVerse — Ramayan & Mahabharat 3D](https://github.com/chandan22-cell/dharmaverse)
-**[Play Live Demo](https://chandan22-cell.github.io/dharmaverse/)** · `Three.js` · `TypeScript` · `Vite`
+> *Design principle:* **Treta Yuga** (*Ramayana*) and **Dvapara Yuga** (*Mahabharata*) lore are kept strictly separated across both projects.
 
-Dual-epic 3D action sandbox running directly in the browser with zero external runtime assets:
-- Two playable realms: **Ramayan** (*Bridge to Lanka*) and **Mahabharat** (*Kurukshetra Dawn*)
-- GPU-instanced armies (320 / 640 warriors), **Chakravyuh** formation rings, and **Ram Setu** voxel building
-- Branching *Dharma* quests, *Astra* combat, chariot (*Ratha*) mounting, procedural `CanvasTexture` surfaces, and Web Audio synthesis (*Shankha*, bow, Astras, ambience)
+## What I Work With
+- **Languages:** TypeScript, JavaScript (ES Modules), Python
+- **Web & Game Dev:** Three.js, HTML5 Canvas, Vite, Web Audio API
+- **Automation & Tooling:** GitHub Actions, Node.js test runner, Playwright, automated PR workflows
 
-### [Yuga Chronicles — Mythic Action-RPG](https://github.com/chandan22-cell/yuga-chronicles)
-**[Play Live Demo](https://chandan22-cell.github.io/yuga-chronicles/)** · `JavaScript` · `Web Audio` · `HTML5 Canvas`
-
-Action-RPG vertical slice celebrating the **Ramayana** (*Treta Yuga*) and **Mahabharata** (*Dvapara Yuga*) with strictly separated timelines:
-- Real-time 3-hit combos, 150ms parry window, i-frame dash, and *Divyastras*
-- Moral *Dharma-Sankata* boons, boss-reactive audio (*Tanpura*, *Shankha*, *Tabla*), and mobile touch controls
-- Persistent *Punya* upgrades & Endless *Yuddha* mode
-
----
-
-## Tech & Focus
-`TypeScript` · `JavaScript` · `Three.js` · `Vite` · `Web Audio API` · `Procedural Generation` · `Google AI & Antigravity`
-
-## Contact
-- Email: `katsukibakugo3756@gmail.com`
-- Phone: `+91 9998410275`
+## GitHub Stats
+[https://github-readme-stats.vercel.app/api?username=chandan22-cell&show_icons=true&theme=tokyonight&hide_border=true]
