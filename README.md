@@ -16,6 +16,3 @@ I build lightweight, high-craft web games inspired by Indian epics — optimized
 - **Languages:** TypeScript, JavaScript (ES Modules), Python
 - **Web & Game Dev:** Three.js, HTML5 Canvas, Vite, Web Audio API
 - **Automation & Tooling:** GitHub Actions, Node.js test runner, Playwright, automated PR workflows
-
-## GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=chandan22-cell&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
